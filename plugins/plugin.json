@@ -1,0 +1,9 @@
+{
+  "name": "snapgen-marketing-tracker",
+  "version": "0.3.0",
+  "description": "Generate a 90-day Twitter/X content marketing tracker Excel file with 180 weekday + 50 weekend tweets across 9 content pillars, 73 reply-opportunity templates across 12 thread types, 30 target accounts, 35 monitor keywords, reply log with auto-metrics, full README documentation, QA validation, and founder build-in-public narrative.",
+  "author": {
+    "name": "Việt (SnapGens)"
+  },
+  "keywords": ["marketing", "content-planning", "twitter", "build-in-public", "excel"]
+}

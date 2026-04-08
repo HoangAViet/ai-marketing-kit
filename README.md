@@ -10,9 +10,23 @@ A growing collection of AI-powered skills, templates, and guides for marketing �
 |-------|-------------|--------|
 | **[90-Day Marketing Tracker](skills/snapgen-marketing-tracker/)** | Generates a full 90-day Twitter/X content calendar as an Excel file — 230 ready-to-publish tweets across 9 content pillars, 73 reply templates for opportunity threads, target account lists, search keywords, media production queue, and QA validation. All customized to your product. | ✅ Ready |
 
+### Resources — [Browse all →](resources/)
+
+Curated collection of 80+ links across 8 categories:
+
+| Category | Highlights |
+|----------|-----------|
+| **[Claude & AI Agent Skills](resources/README.md#claude--ai-agent-skills)** | 8 open-source skill repos (15–220+ skills each) + 4 awesome-lists |
+| **[AI Marketing Tools](resources/README.md#ai-marketing-tools)** | Content creation, social media, visual, email tools |
+| **[Twitter/X Growth](resources/README.md#twitterx-growth--build-in-public)** | 70/30 reply strategy, build-in-public playbooks, 2026 algorithm changes |
+| **[SEO & Content](resources/README.md#seo--content-optimization)** | Free open-source SEO tools + commercial AI SEO |
+| **[Prompt Libraries](resources/README.md#prompt-libraries)** | 4,300+ marketing prompts, Anthropic official library |
+| **[Courses & Guides](resources/README.md#courses--guides)** | Claude-specific guides, indie hacker marketing, SaaS growth |
+| **[Communities](resources/README.md#communities--newsletters)** | Indie Hackers, build-in-public, plugin discovery |
+
 ### Guides *(coming soon)*
 
-Playbooks and frameworks for using AI effectively in marketing workflows — content strategy, audience research, competitive analysis, email sequences, and more.
+Playbooks and frameworks for using AI effectively in marketing workflows.
 
 ### Prompts *(coming soon)*
 

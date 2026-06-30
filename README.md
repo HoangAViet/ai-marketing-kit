@@ -139,6 +139,22 @@ Each script has clearly marked customization variables at the top. Claude handle
 | `06_bonus_pool.py` | 45 evergreen tweets |
 | `07_readme_weekends.py` | `PRODUCT_NAME`, `START_DATE`, `END_DATE`, `NORTH_STAR` |
 | `08_reply_opportunities.py` | `PRODUCT_NAME`, `PRODUCT_URL`, `ONE_LINER`, `PRICING`, `FEATURES[]`, `COMPETITORS[]` |
+| `09_import_tweetclaw_opportunities.py` | TweetClaw search or monitor CSV path |
+
+### Import TweetClaw reply opportunities
+
+If you already collect X/Twitter search or monitor results with
+[TweetClaw](https://github.com/Xquik-dev/tweetclaw), import those CSV rows into
+the tracker after the reply system exists:
+
+```bash
+python3 skills/snapgen-marketing-tracker/scripts/09_import_tweetclaw_opportunities.py \
+  Screenify-90-Day-Tracker.xlsx tweetclaw-opportunities.csv
+```
+
+The script creates a `TweetClaw Opportunities` sheet with source, query, author,
+URL, post text, metrics, intent, reply angle, and review status columns. Use it
+as a review queue before copying any reply into the `Reply Log`.
 
 ---
 

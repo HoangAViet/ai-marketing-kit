@@ -112,6 +112,18 @@ python3 scripts/07_readme_weekends.py <output.xlsx>  # rewrites README + fills 5
 python3 scripts/08_reply_opportunities.py <output.xlsx>  # adds Reply Templates + Targets + Log
 ```
 
+Optional: if the user exports X/Twitter search or monitor results from
+TweetClaw, import them after Step 8:
+
+```bash
+python3 scripts/09_import_tweetclaw_opportunities.py <output.xlsx> tweetclaw-opportunities.csv
+```
+
+This creates a `TweetClaw Opportunities` sheet with author, URL, text, metrics,
+intent, suggested reply angle, and review status columns. Treat it as a review
+queue only. Do not paste or publish replies without the user's explicit
+approval.
+
 **Step 8 adds reply-opportunity system** — 3 new sheets that handle the "reactive" side of Twitter/X growth (replying to other people's opportunity threads, not just posting your own content):
 - **Reply Templates** (73 templates, 12 categories, color-coded) — copy-paste replies for threads like "GM what are you building?", "Pitch your product", "Drop your link", "Show MRR", "I'll RT best X", etc.
 - **Reply Targets** — 30 accounts to follow with notifications ON + 35 search keywords with intent classification (🔥 High / 🟡 Medium / 🔵 Low)

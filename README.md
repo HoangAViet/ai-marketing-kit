@@ -1,6 +1,6 @@
 # AI Marketing Kit
 
-A growing collection of AI-powered skills, templates, and guides for marketing — built for [Claude Code](https://docs.anthropic.com/en/docs/claude-code) and [Cowork](https://claude.ai).
+A growing collection of AI-powered skills, templates, and guides for marketing — built for [Claude Code](https://docs.anthropic.com/en/docs/claude-code) and [Claude](https://www.anthropic.com/claude).
 
 ## What's Inside
 
@@ -38,7 +38,7 @@ Battle-tested prompt templates for common marketing tasks.
 
 ### Option A: Cowork (Desktop App)
 
-1. Download `snapgen-marketing-tracker.plugin` from [Releases](../../releases)
+1. Download `snapgen-marketing-tracker.plugin` from [Releases](https://github.com/HoangAViet/AI-Marketing-Kit/releases)
 2. Double-click the file (or drag it into Cowork)
 3. Done — ask Claude: *"Create a 90-day marketing tracker for [your product]"*
 
@@ -174,4 +174,4 @@ MIT
 
 ---
 
-Built with Claude by [@mrbriann_](https://x.com/mrbriann_)
+Built with Claude by @mrbriann_
